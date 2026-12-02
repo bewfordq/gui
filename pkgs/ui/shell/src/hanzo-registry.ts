@@ -1181,7 +1181,6 @@ export const HANZO_SURFACES: HanzoSurface[] = [
       { id: 'solutions', label: phrase('Solutions'), href: U.solutions },
       { id: 'developers', label: phrase('Developers'), href: U.docs },
       { id: 'pricing', label: phrase('Pricing'), href: U.pricing },
-      { id: 'enterprise', label: phrase('Enterprise'), href: U.enterprise },
     ],
     secondaryCTA: { id: 'docs', label: phrase('Documentation'), href: U.docs },
     // "Try Hanzo", not "Open Chat" — the storefront's primary action names the
